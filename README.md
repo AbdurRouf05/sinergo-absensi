@@ -1,51 +1,44 @@
-# SISTEM PRESENSI SINERGO (SINERGO ATTENDANCE SYSTEM)
+<div align="center">
 
-**Hak Cipta (c) 2026 Abdur Rouf. Seluruh Hak Cipta Dilindungi Undang-Undang.**
+# Sinergo Absensi
 
-Repositori ini berisi kode sumber untuk **Sistem Presensi Sinergo**, sebuah aplikasi mobile berbasis **Flutter** yang dikembangkan dengan prinsip **Clean Architecture** dan **GetX**, dirancang khusus untuk skalabilitas tinggi dan kemampuan offline-first.
+**Aplikasi Manajemen Absensi Karyawan Berbasis Mobile**
 
-## PEMBERITAHUAN HUKUM DAN BATASAN PENGGUNAAN
+[![Flutter](https://img.shields.io/badge/Framework-Flutter-02569B?style=flat-square&logo=flutter)](https://flutter.dev/)
+[![Firebase](https://img.shields.io/badge/Database-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com/)
 
-**PERINGATAN: PERANGKAT LUNAK PROPRIETARY (KEPEMILIKAN PRIBADI)**
-
-Kode sumber ini adalah kekayaan intelektual eksklusif milik **Abdur Rouf**. Kode ini dipublikasikan di GitHub semata-mata untuk tujuan portofolio dan demonstrasi edukasi.
-
-### TINDAKAN YANG DILARANG KERAS
-
-1.  **DILARANG PENGGUNAAN KOMERSIL**: Dilarang keras menggunakan kode ini, baik sebagian maupun keseluruhan, untuk produk komersial, layanan berbayar, atau operasional bisnis tanpa izin tertulis yang eksplisit dari pemilik.
-2.  **DILARANG DISTRIBUSI TANPA IZIN**: Anda tidak diperbolehkan mengunggah ulang, mendistribusikan, atau menyebarkan kode ini di platform manapun.
-3.  **DILARANG PLAGIASI**: Mengklaim karya ini sebagai milik Anda sendiri atau menghapus header hak cipta merupakan pelanggaran serius terhadap hak kekayaan intelektual.
-
-**Setiap pelanggaran terhadap ketentuan ini dapat dikenakan tindakan hukum.**
+</div>
 
 ---
 
-## RINGKASAN PROYEK
+## PROJECT OVERVIEW
 
-Aplikasi ini direkayasa untuk menangani alur kerja absensi yang kompleks dengan fokus utama pada integritas data dan pengalaman pengguna.
+Sebuah aplikasi presensi harian karyawan berbasis perangkat bergerak (Mobile) yang dikembangkan untuk menyederhanakan alur absensi secara digital. Dirancang menggunakan arsitektur hybrid modern untuk menghasilkan performa tinggi di berbagai platform.
 
-### Fitur Teknis Utama
+## KEY FEATURES
 
-- **Framework**: Flutter (Dart)
-- **Arsitektur**: Clean Architecture (Domain, Data, Presentation Layers)
-- **Manajemen State**: GetX
-- **Database Lokal**: Isar (NoSQL, Offline-first)
-- **Integrasi Backend**: PocketBase (Realtime Sync)
-- **Keamanan**: Penyimpanan Lokal Terenkripsi, Role-Based Access Control
+- **Mobile Attendance:** Kemudahan absensi darimana saja menggunakan perangkat mobile.
+- **Real-time Logging:** Pencatatan waktu kedatangan dan kepulangan yang tersinkronisasi.
+- **Cross-Platform:** Kompatibel dengan perangkat Android maupun iOS berkat arsitektur codebase tunggal.
+- **Cloud Backend:** Penyimpanan data terpusat dan aman menggunakan teknologi Firebase.
 
-### Persyaratan Sistem
+## TECHNOLOGY STACK
 
-Untuk membangun dan menjalankan proyek ini bagi keperluan peninjauan:
+- **Framework:** Flutter
+- **Language:** Dart
+- **Backend & Database:** Firebase Realtime Database / Firestore
 
-- **Flutter SDK**: Stable Channel (Versi Terbaru)
-- **Dart SDK**: Versi yang kompatibel
-- **Android SDK**: API Level 34+ (Upside Down Cake)
+## GETTING STARTED
 
----
+**Prerequisites:** Flutter SDK, Android Studio / Xcode
 
-## KONTAK
+```bash
+# Clone repository
+git clone https://github.com/AbdurRouf05/sinergo-absensi.git
 
-Untuk pertanyaan bisnis, lisensi, atau permintaan izin, silakan hubungi:
+# Install dependencies
+flutter pub get
 
-**Abdur Rouf**
-_(Informasi profil tersedia di GitHub)_
+# Run on connected device or emulator
+flutter run
+```
